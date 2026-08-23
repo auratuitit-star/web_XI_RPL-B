@@ -10,6 +10,28 @@ window.addEventListener("DOMContentLoaded", function () {
         return;
     }
 
+    // Tombol mata: tampilkan / sembunyikan password
+    const kolomSandi = document.getElementById("password");
+    const tombolMata = document.getElementById("lihatSandi");
+
+    tombolMata.addEventListener("click", function () {
+
+        const terlihat = kolomSandi.type === "text";
+
+        kolomSandi.type = terlihat ? "password" : "text";
+        this.classList.toggle("aktif", !terlihat);
+
+        this.setAttribute(
+            "aria-label",
+            terlihat ? "Tampilkan password" : "Sembunyikan password"
+        );
+
+        // Kursor tetap di ujung teks, tidak lompat ke awal
+        kolomSandi.focus();
+        const n = kolomSandi.value.length;
+        kolomSandi.setSelectionRange(n, n);
+    });
+
     document.getElementById("loginForm")
         .addEventListener("submit", function (e) {
 
