@@ -29,10 +29,25 @@
            placeholder="Username"
            required>
 
-    <input type="password"
-           id="password"
-           placeholder="Password"
-           required>
+    <div class="kolom-sandi">
+
+        <input type="password"
+               id="password"
+               placeholder="Password"
+               required>
+
+        <button type="button" id="lihatSandi" aria-label="Tampilkan password">
+
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+                <line class="coret" x1="4" y1="20" x2="20" y2="4"></line>
+            </svg>
+
+        </button>
+
+    </div>
 
     <button type="submit" id="loginBtn">
         Login
