@@ -28,3 +28,29 @@ body{ display:grid;place-items:center;padding:62px 24px 24px; }
 .login-card button{ width:100%;margin-top:6px; }
 
 @media (min-width:900px){ body{ padding:76px 24px 24px; } }
+
+/* Kolom password + tombol mata */
+.kolom-sandi{ position:relative;margin-bottom:12px; }
+
+.kolom-sandi input{ margin-bottom:0;padding-right:48px; }
+
+.kolom-sandi button{
+    position:absolute;top:50%;right:6px;
+    transform:translateY(-50%);
+    width:34px;height:34px;padding:0;
+    display:grid;place-items:center;
+    border-radius:var(--r-pill);
+    background:none;border:0;
+    color:var(--txt-2);
+    opacity:.55;
+    transition:opacity .18s ease,color .18s ease;
+}
+
+.kolom-sandi svg{ width:19px;height:19px;display:block; }
+
+/* Garis coret muncul saat password disembunyikan */
+.kolom-sandi .coret{ opacity:1;transition:opacity .18s ease; }
+.kolom-sandi button.aktif .coret{ opacity:0; }
+
+.kolom-sandi button:hover{ filter:none;opacity:.75; }
+.kolom-sandi button.aktif{ opacity:1;color:var(--violet); }
